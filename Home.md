@@ -6,9 +6,9 @@ Welcome to the Upgrader wiki!
 Configuration settings is defined in Upgrader.exe.config. They include the following:
 
 ``
-            <setting name="SourceDirectory" serializeAs="String">
-                <value>C:\Temp\Upgrader_base_files\</value>
-            </setting>
+<setting name="SourceDirectory" serializeAs="String">
+    <value>C:\Temp\Upgrader_base_files\</value>
+</setting>
 ``
             <setting name="ManifestFile" serializeAs="String">
                 <value />
