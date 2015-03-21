@@ -1,5 +1,6 @@
-## Upgrader: A Simple Deployment and Upgrade Utility for .Net applications.
+## A Simple Deployment and Upgrade Utility for .Net applications.
 
+We all know and respect MS ClickOnce technology to install and update .Net desktop applications. It is too much 
 
 ## Upgrader setup
 
