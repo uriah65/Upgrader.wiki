@@ -3,9 +3,9 @@
 
 ## Upgrader setup
 
-To use Upgrader a copy of application files has to be placed in a network directory called application base. Users should have read-only access to the directory, and even execute permissions can be revoked. On a user's PC Upgrader.exe, Upgrader.Lib.dll and Upgrader.exe.config has to be placed in application directory. 
+A copy of application files is placed in a network directory called application base. Users should have read-only access to the directory, and even execute permissions from it, can be revoked. On a user's PC Upgrader.exe, Upgrader.Lib.dll and Upgrader.exe.config has to be placed in application directory. 
 
-Upgrader.exe.config file should be configured to contain the name application execution file, path to the application base and other optional parameters. The following diagram explains Upgrader behavior when user starts application from the desktop shortcut.
+Upgrader.exe.config file configured to contain the name application exe file, path to the application base and optionally some other parameters. The following diagram explains what happens when user starts application from the desktop shortcut.
 
  
 ![](https://github.com/uriah65/Upgrader/blob/master/Documents/Fig01.png)
