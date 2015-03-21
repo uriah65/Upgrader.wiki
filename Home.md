@@ -1,6 +1,8 @@
 # [D R A F T ] Welcome to the Upgrader wiki!
 
 
+
+
 ## Configuration Settings
 
 Configuration settings is defined in Upgrader.exe.config. They include the following:
