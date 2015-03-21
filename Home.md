@@ -1,5 +1,5 @@
-Welcome to the Upgrader wiki!
-(Draft)
+# [D R A F T ] Welcome to the Upgrader wiki!
+
 
 ## Configuration Settings
 
