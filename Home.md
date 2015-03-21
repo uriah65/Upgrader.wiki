@@ -1,7 +1,7 @@
 # [D R A F T ] Welcome to the Upgrader wiki!
 
 
-
+![](https://github.com/uriah65/Upgrader/blob/master/Documents/Fig01.png)
 
 ## Configuration Settings
 
