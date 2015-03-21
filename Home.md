@@ -7,9 +7,9 @@ Configuration settings is defined in Upgrader.exe.config. They include the follo
 
 ``
             <setting name="SourceDirectory" serializeAs="String">
-``
                 <value>C:\Temp\Upgrader_base_files\</value>
             </setting>
+``
             <setting name="ManifestFile" serializeAs="String">
                 <value />
             </setting>
