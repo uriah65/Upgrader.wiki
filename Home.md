@@ -1,4 +1,4 @@
-## Simple Deployment and Upgrade Utility for .Net applications.
+## Upgrader: A Simple Deployment and Upgrade Utility for .Net applications.
 
 
 ## Upgrader setup
