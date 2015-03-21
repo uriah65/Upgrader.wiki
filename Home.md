@@ -5,14 +5,14 @@ Welcome to the Upgrader wiki!
 
 Configuration settings is defined in Upgrader.exe.config. They include the following:
 
-* **SourceDirectory** - (required) location where application deployment files are kept.
+* **SourceDirectory** - (string, required) Location where application deployment files are kept.
 
-* **StartUpArguments**  - application exe file  followed by arguments
+* **StartUpArguments**  - (string) Application exe file  followed by arguments
 
-* **Application Name**  - bb
+* **Application Name**  - (string) Name of the application controlled by upgrader. This message is used as a title of the Upgrade Message pop-up window and error notification windows. If not setup, - default name 'Upgrader' will be used.
 
-* **ShowUpgradeMessage** - mmm
+* **ShowUpgradeMessage** - (boolean)
 
-* **ManifestFile**  - 
+* **ManifestFile**  - (string)    
 
 
