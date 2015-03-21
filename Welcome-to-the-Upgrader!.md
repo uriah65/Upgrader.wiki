@@ -1,4 +1,3 @@
-#  Welcome to the Upgrader!
 ## Simple Deployment and Upgrade Utility for .Net applications.
 
 
