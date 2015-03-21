@@ -1,6 +1,10 @@
 ## A Simple Deployment and Upgrade Utility for .Net applications.
 
-We all know and respect MS ClickOnce technology to install and update .Net desktop applications. It is too much 
+We all know and love MS ClickOnce technology to install and update .Net desktop applications. It is a great tool, bu sometimes it is too much, too slow and too ceremonial to use.
+
+As a rule, .Net desktop application do not require complicated installation and can be installed and updated by a simple file copy.
+
+This is exactly the idea of the utility that is described here. I have been happily using it for a number of year in corporate environment and decided to share it here.
 
 ## Upgrader setup
 
