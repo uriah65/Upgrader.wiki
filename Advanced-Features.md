@@ -1,6 +1,6 @@
 ## Stop File
 
-If the file with the name _Stop.txt is present in the deployment directory, the Upgrader will perfrom an upgrade, but will not start main application. The message will popup to the user, displaying a text from _Stop.txt file. If the file contains no text the message "Access to the application '...' is temporarily suspended."
+If the file with the name _Stop.txt is present in the deployment directory, the Upgrader will perfrom an upgrade, but will not start main application. The window will pop up showing a text message from _Stop.txt file. If the file is empty, the default text "Access to the application '...' is temporarily suspended." will be shown.
 
 ## Manifest file
 
