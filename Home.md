@@ -10,10 +10,13 @@ A copy of application files is placed in a network directory called application 
 
 Upgrader.exe.config file configured to contain the name application exe file, path to the application base and optionally some other parameters. The following diagram explains what happens when user starts application from the desktop shortcut.
 
- 
-![](https://github.com/uriah65/Upgrader/blob/master/Documents/Fig01.png)
+### Setting up application base directory
+ ![](https://github.com/uriah65/Upgrader/blob/master/Documents/Fig01.png)
+### Setting up client PC
 ![](https://github.com/uriah65/Upgrader/blob/master/Documents/Fig02.png)
+### First run
 ![](https://github.com/uriah65/Upgrader/blob/master/Documents/Fig03.png)
+
 ![](https://github.com/uriah65/Upgrader/blob/master/Documents/Fig04.png)
 
 ## Upgrader Configuration Settings
