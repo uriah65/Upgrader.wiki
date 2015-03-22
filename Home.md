@@ -10,9 +10,9 @@ A copy of application files is placed in a network directory called application 
 
 Upgrader.exe.config file configured to contain the name application exe file, path to the application base and optionally some other parameters. The following diagram explains what happens when user starts application from the desktop shortcut.
 
-**Create Application Base folder**
- ![](https://github.com/uriah65/Upgrader/blob/master/Documents/Fig01.png)
 
+ ![](https://github.com/uriah65/Upgrader/blob/master/Documents/Fig01.png)
+**Create Application Base folder**
 1. Allocate network directory, - application base with read-only permissions to the users.
 2. Copy applications files in the base directory together with two upgrader files.
 3. Modify configuration file to point to application base folder, MyApp.exe file and specify additional options if required.
@@ -23,16 +23,16 @@ Upgrader.exe.config file configured to contain the name application exe file, pa
 1. Copy two upgrader files to the client's application folder.
 2. Drag out a shortcut for Upgrader.exe to the client's desktop and name it MyApp.
 
-**Deploy**
-![](https://github.com/uriah65/Upgrader/blob/master/Documents/Fig03.png)
 
+![](https://github.com/uriah65/Upgrader/blob/master/Documents/Fig03.png)
+**Deploy**
 1. Execute Upgrader.exe first time.
 2. Upgrader will discover 'new' application files in the base directory.
 3. it will copy them to the local folder and will start MyApp.exe.
 
-**Use**
-![](https://github.com/uriah65/Upgrader/blob/master/Documents/Fig04.png)
 
+![](https://github.com/uriah65/Upgrader/blob/master/Documents/Fig04.png)
+**Use**
 1. Each time user clicks on the short-cut, Upgrader compares local file dates with files in the base directory. If no new files found, it start MyApp.exe.
 2. As soon as newer versions of the files has been posted to the application base, ...
 3. ... Upgrader copies them over before start MyApp.exe. 
