@@ -5,7 +5,7 @@ If the file with the name _Stop.txt is present in the deployment directory, the 
 ## Manifest file
 
 A text file with the name defined in Upgrader.exe.config can be placed in the deployment directory. Each line of this file should contain a file name that would be considered by the Upgrader.
-A command ##overwrite can be put
+A command **##overwrite** can be put on a separate line of the manifest file. In this case upgrader will copy over to the local folder all files listed in manifest even if their dates are older.
 
 ## Some other points of interest
 
