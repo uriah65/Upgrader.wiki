@@ -12,7 +12,10 @@ Upgrader.exe.config file configured to contain the name application exe file, pa
 
 **I. Create Application Base folder.**
  ![](https://github.com/uriah65/Upgrader/blob/master/Documents/Fig01.png)
-Allocate network directory, - application base with read-only permissions to the users (1). Copy applications files in the base directory together with two upgrader files (2). Modify configuration file to point to application base folder, MyApp.exe file and specify additional options if required (3).
+1. Allocate network directory, - application base with read-only permissions to the users.
+2. Copy applications files in the base directory together with two upgrader files.
+3. Modify configuration file to point to application base folder, MyApp.exe file and specify additional options if required.
+
 **II. Set up client PC**
 ![](https://github.com/uriah65/Upgrader/blob/master/Documents/Fig02.png)
 3. Execute upgrader
