@@ -56,12 +56,3 @@ Upgrader configuration is defined in **Upgrader.exe.config**. It includes:
 * **ShowUpgradePopup** - Allows to show an upgrade notification window that pops when the Upgrader copies a new version of the main application. (optional, boolean)
 
 * **ManifestFile**  - The name of an optional text file located in the deployment directory to control advanced features of the Upgrader, such as list of the files to be upgraded, mandatory upgrade files and other. (optional, string).
-
-## Some points of interest
-
-Here are some interesting points
-
-1. If MyApp.exe is running, upgrader will not be able to replace MyApp.exe file, because it is locked. An error message "Another version of the application is running" will be shown.
-2. If newer Upgrader.exe file is placed in the deployment directory, it cannot be copied to the local folder, because local Upgrader.exe is running and locked. Because of this Upgrader.exe file name is excluded from the date comparasion. (Upgrade the upgrader issue.)
-3. File Upgrader.exe.config can be changed in the deployment directory, and the newer version will be copied to the local folder. However, it will be effective only on the next run.
-4. If local files are marked as read-only, file copy function will fail. Because of this upgrader removes read-only flag from all files in local directory.
