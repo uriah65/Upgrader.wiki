@@ -4,3 +4,7 @@
 2. If newer Upgrader.exe file is placed in the deployment directory, it cannot be copied to the local folder, because local Upgrader.exe is running and locked. Because of this Upgrader.exe file name is excluded from the date comparasion. (Upgrade the upgrader issue.)
 3. File Upgrader.exe.config can be changed in the deployment directory, and the newer version will be copied to the local folder. However, it will be effective only on the next run.
 4. If local files are marked as read-only, file copy function will fail. Because of this upgrader removes read-only flag from all files in local directory.
+
+## Stop File
+
+If the file with the name _Stop.txt is present in the deployment directory, the upgrade will perfrom an upgrade, but will not start main application. The message will popup showing any text put into _Stop.txt file. If the file contains no text the message "Access to the application '...' is temporarily suspended."  
