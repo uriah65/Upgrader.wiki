@@ -47,7 +47,7 @@ Upgrader configuration is defined in **Upgrader.exe.config**. It includes:
 * **DeploymentDirectory** - The path to the deployment directory where the master copy of the application files is stored. For example: _\\\\networkshare\myapplication\base_.
 (required, string)
 
-* **StartuApplicationExe**  - The name of the main application executable that has to be started when Upgrader finishes. Can include arguments for the main application. For example _MyApplication.exe arg1, arg2_.
+* **StartupApplicationExe**  - The name of the main application executable that has to be started when Upgrader finishes. Can include arguments for the main application. For example _MyApplication.exe arg1, arg2_.
 (optional, string)
 
 * **StartupApplication Name**  - Display name of the main application. This string is used for the title of the Upgrade Pop window and error notification windows.
