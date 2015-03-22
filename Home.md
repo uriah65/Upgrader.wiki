@@ -13,8 +13,8 @@ Upgrader.exe.config file configured to contain the name application exe file, pa
 **Create Application Base folder**
  ![](https://github.com/uriah65/Upgrader/blob/master/Documents/Fig01.png)
 
-1. _Allocate network directory, - application base with read-only permissions to the users._
-2. Copy applications files in the base directory together with two upgrader files._
+1. Allocate network directory, - application base with read-only permissions to the users.
+2. Copy applications files in the base directory together with two upgrader files.
 3. Modify configuration file to point to application base folder, MyApp.exe file and specify additional options if required.
 
 **Set up client PC**
@@ -30,7 +30,7 @@ Upgrader.exe.config file configured to contain the name application exe file, pa
 2. Upgrader will discover 'new' application files in the base directory.
 3. it will copy them to the local folder and will start MyApp.exe.
 
-4. Regular usage
+**Use**
 ![](https://github.com/uriah65/Upgrader/blob/master/Documents/Fig04.png)
 
 1. Each time user clicks on the short-cut, Upgrader compares local file dates with files in the base directory. If no new files found, it start MyApp.exe.
