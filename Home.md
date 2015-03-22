@@ -16,6 +16,7 @@ Here are the step that can be performed to set up an application (MyApp.exe) wit
 1. Allocate a network directory and set up read-only permissions to the users. 
 2. Copy applications files to the directory and include two upgrader files.
 3. Modify Upgrader.exe.config file to point to the deployment directory and MyApp.exe file.
+
  ![](https://github.com/uriah65/Upgrader/blob/master/Documents/Fig01.png)
 
 **Set up client's PC**
