@@ -4,6 +4,9 @@ If the file with the name _Stop.txt is present in the deployment directory, the 
 
 ## Manifest file
 
+A text file with the name defined in Upgrader.exe.config can be placed in the deployment directory. Each line of this file should contain a file name that would be considered by the Upgrader.
+A command ####overwrite can be put
+
 ## Some other points of interest
 
 1. If MyApp.exe is running, upgrader will not be able to replace MyApp.exe file, because it is locked. An error message "Another version of the application is running" will be shown.
