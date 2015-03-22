@@ -4,7 +4,7 @@ We all know and love ClickOnce technology created by Microsoft to install and up
 
 From the very beginning .Net desktop application where designed with ability to be installed by copying files, without a need for any registration or installation. If application upgrade is required, - a newer files can be copied. This is exactly the idea behind the Upgrader utility. 
 
-The utility is set up to execute in place of the main .Net application. if first compares dates of the application files in the local folder with the dates of the files in a deployment directory. If newer files are discovered they are copied over to the local folder. After compassion is finished, upgrader starts the main application.
+The utility is set up to execute in place of the main .Net application. Upgrader compares dates of the application files in the local folder with the dates of the files in a deployment directory. If newer files are discovered they are copied over to the local folder. After compassion is finished, upgrader starts the main application.
 
 
 ## Upgrader setup
