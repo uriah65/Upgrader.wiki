@@ -26,6 +26,7 @@ Upgrader.exe.config file configured to contain the name application exe file, pa
 
 ![](https://github.com/uriah65/Upgrader/blob/master/Documents/Fig03.png)
 **Deploy**
+
 1. Execute Upgrader.exe first time.
 2. Upgrader will discover 'new' application files in the base directory.
 3. it will copy them to the local folder and will start MyApp.exe.
@@ -33,6 +34,7 @@ Upgrader.exe.config file configured to contain the name application exe file, pa
 
 ![](https://github.com/uriah65/Upgrader/blob/master/Documents/Fig04.png)
 **Use**
+
 1. Each time user clicks on the short-cut, Upgrader compares local file dates with files in the base directory. If no new files found, it start MyApp.exe.
 2. As soon as newer versions of the files has been posted to the application base, ...
 3. ... Upgrader copies them over before start MyApp.exe. 
