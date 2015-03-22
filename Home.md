@@ -9,7 +9,7 @@ The utility is set up to execute in place of the main .Net application. Upgrader
 
 ## Upgrader setup
 
-Here are the step that can be performed to set up an application (MyApp.exe) with the upgrader utility.
+Here is how to set up an application (MyApp.exe) with the upgrader utility.
 
 **Create application deployment directory**
 
