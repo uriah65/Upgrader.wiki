@@ -12,6 +12,9 @@ Upgrader.exe.config file configured to contain the name application exe file, pa
 
  
 ![](https://github.com/uriah65/Upgrader/blob/master/Documents/Fig01.png)
+![](https://github.com/uriah65/Upgrader/blob/master/Documents/Fig02.png)
+![](https://github.com/uriah65/Upgrader/blob/master/Documents/Fig03.png)
+![](https://github.com/uriah65/Upgrader/blob/master/Documents/Fig04.png)
 
 ## Upgrader Configuration Settings
 
