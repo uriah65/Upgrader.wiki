@@ -7,7 +7,7 @@ From the very beginning .Net desktop application where designed with ability to 
 The utility is set up to execute in place of the main .Net application. Upgrader compares dates of the application files in the local folder with the dates of the files in a deployment directory. If newer files are discovered they are copied over to the local folder. After compassion is finished, upgrader starts the main application.
 
 
-## Upgrader setup
+## Setting up
 
 Here is how to set up an application (MyApp.exe) with the upgrader utility.
 
@@ -40,7 +40,7 @@ Here is how to set up an application (MyApp.exe) with the upgrader utility.
 
 
 
-## Upgrader Configuration Settings
+## Configuration
 
 Upgrader configuration is defined in **Upgrader.exe.config**. It includes:
 
