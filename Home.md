@@ -56,3 +56,5 @@ Upgrader configuration is defined in **Upgrader.exe.config**. It includes:
 * **ShowUpgradePopup** - Allows to show an upgrade notification window that pops when the Upgrader copies a new version of the main application. (optional, boolean)
 
 * **ManifestFile**  - The name of an optional text file located in the deployment directory to control advanced features of the Upgrader, such as list of the files to be upgraded, mandatory upgrade files and other. (optional, string).
+
+* **AllowOffline**  - Notify upgrader to start main application when deployment directory is not available. If set to false, the error message will display.
