@@ -10,10 +10,10 @@ A copy of application files is placed in a network directory called application 
 
 Upgrader.exe.config file configured to contain the name application exe file, path to the application base and optionally some other parameters. The following diagram explains what happens when user starts application from the desktop shortcut.
 
-I. Create Application Base folder. 
+**I. Create Application Base folder. **
  ![](https://github.com/uriah65/Upgrader/blob/master/Documents/Fig01.png)
-(1) Allocate network directory, - application base with read-only permissions to the users. (2) Copy applications files in the base directory together with two upgrader files. (3) Modify configuration file to point to application base folder, MyApp.exe file and specify additional options if required.
-2. Set up client PC
+Allocate network directory, - application base with read-only permissions to the users (1). Copy applications files in the base directory together with two upgrader files (2). Modify configuration file to point to application base folder, MyApp.exe file and specify additional options if required (3).
+**II. Set up client PC**
 ![](https://github.com/uriah65/Upgrader/blob/master/Documents/Fig02.png)
 3. Execute upgrader
 ![](https://github.com/uriah65/Upgrader/blob/master/Documents/Fig03.png)
@@ -36,5 +36,4 @@ Configuration settings is defined in Upgrader.exe.config. They include the follo
 * **ShowUpgradeMessage** - Allows to show or hide a message window with animation that pops up, when Upgrader founds a new version of the application. (optional, boolean)
 
 * **ManifestFile**  - The name a text file that may be located in the code base directory to control advanced features of the Upgrader, such as list of the files to be upgraded, mandatory upgrade files and other. (optional, string).
-
 
