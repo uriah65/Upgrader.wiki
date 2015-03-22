@@ -9,7 +9,9 @@ For example file can be named MyApp.manifest and can contain
 
 ``
 MyApp.exe
+
 MyApp.dll
+
 MyApp.txt
 ``
 
