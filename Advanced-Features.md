@@ -5,17 +5,16 @@ If the file with the name _Stop.txt is present in the deployment directory, the 
 ## Manifest file
 
 A text file with the name defined in Upgrader.exe.config can be placed in the deployment directory. Each line of this file should contain a file name that would be considered by the Upgrader. 
-For example file can be named MyApp.manifest and can contain 
+For example file can be named MyApp.manifest and can contain three lines
 
 
-`MyApp.exe
-
+MyApp.exe
 
 MyApp.dll
 
+MyApp.txt
 
-MyApp.txt`
-
+In this case only these three files will be considered by the Upgrader, but not the all files from the deployment folder.
 
 In addition, text **_##overwrite_** can be put on a separate line of the manifest file. This will command the Upgrader to copy files listed in manifest from the deployment folder to the local application folder disregarding file dates.
 
