@@ -1,7 +1,5 @@
 ## Some points of interest
 
-Here are some interesting points
-
 1. If MyApp.exe is running, upgrader will not be able to replace MyApp.exe file, because it is locked. An error message "Another version of the application is running" will be shown.
 2. If newer Upgrader.exe file is placed in the deployment directory, it cannot be copied to the local folder, because local Upgrader.exe is running and locked. Because of this Upgrader.exe file name is excluded from the date comparasion. (Upgrade the upgrader issue.)
 3. File Upgrader.exe.config can be changed in the deployment directory, and the newer version will be copied to the local folder. However, it will be effective only on the next run.
