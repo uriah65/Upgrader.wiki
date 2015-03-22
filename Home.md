@@ -11,6 +11,7 @@ A copy of application files is placed in a network directory called application 
 Upgrader.exe.config file configured to contain the name application exe file, path to the application base and optionally some other parameters. The following diagram explains what happens when user starts application from the desktop shortcut.
 
 **Create Application Base folder**
+
 1. Allocate network directory, - application base with read-only permissions to the users.
 2. Copy applications files in the base directory together with two upgrader files.
 3. Modify configuration file to point to application base folder, MyApp.exe file and specify additional options if required.
