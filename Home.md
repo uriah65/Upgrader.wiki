@@ -1,14 +1,12 @@
 ## A Simple Deployment and Upgrade Utility for .Net applications.
 
-We all know and love MS ClickOnce technology to install and update .Net desktop applications. It is a great tool, but is often too much, too slow, too intrusive and too ceremonial to use. 
+We all know and love ClickOnce technology created by Microsoft to install and update .Net desktop applications. It is a great tool, but is often too much, too slow, too intrusive and too ceremonial to use. 
 
-From the very beginning .Net desktop application where designed with ability to be installed as a file copy. This is exactly the idea of the Upgrader utility. 
+From the very beginning .Net desktop application where designed with ability to be installed as a file copy. If application upgrade is required, - a newer files can be copied. This is exactly the idea of the Upgrader utility. 
 
 ## Upgrader setup
 
-A copy of application files is placed in a network directory called application base. Users should have read-only access to the directory, and even execute permissions from it, can be revoked. On a user's PC Upgrader.exe, Upgrader.Lib.dll and Upgrader.exe.config has to be placed in application directory. 
-
-Upgrader.exe.config file configured to contain the name application exe file, path to the application base and optionally some other parameters. The following diagram explains what happens when user starts application from the desktop shortcut.
+A copy of application files is placed in a network directory called application base. Users should have read-only access to the directory, and even execute permissions from it, can be revoked. On a user's PC Upgrader.exe and Upgrader.exe.config has to be placed in application directory. 
 
 **Create Application Base folder**
 
@@ -30,7 +28,7 @@ Upgrader.exe.config file configured to contain the name application exe file, pa
 3. it will copy them to the local folder and will start MyApp.exe.
 ![](https://github.com/uriah65/Upgrader/blob/master/Documents/Fig03.png)
 
-**Use**
+**Regular Use**
 
 1. Each time user clicks on the short-cut, Upgrader compares local file dates with files in the base directory. If no new files found, it start MyApp.exe.
 2. As soon as newer versions of the files has been posted to the application base, ...
