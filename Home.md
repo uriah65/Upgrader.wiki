@@ -4,6 +4,9 @@ We all know and love ClickOnce technology created by Microsoft to install and up
 
 From the very beginning .Net desktop application where designed with ability to be installed as a file copy. If application upgrade is required, - a newer files can be copied. This is exactly the idea of the Upgrader utility. 
 
+A small utility Upgrader.exe is executed before the main .Net application. This utility compares dated of the local application files with the dates of the files in a deployment application directory. If newer has newer dates have discovered, files get copied to the local folder before main application starts.
+
+
 ## Upgrader setup
 
 A copy of application files is placed in a network directory called application base. Users should have read-only access to the directory, and even execute permissions from it, can be revoked. On a user's PC Upgrader.exe and Upgrader.exe.config has to be placed in application directory. 
