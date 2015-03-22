@@ -28,13 +28,13 @@ Here is how to set up an application (MyApp.exe) with the upgrader utility.
 **First run**
 
 1. Click on the shortcut and execute Upgrader.exe.
-2. Upgrader will discover 'new' application files in the deployment directory and will copy them locally.
+2. Upgrader will discover 'new' application files in the deployment directory and copy them locally.
 3. Upgrader will start MyApp.exe.
 ![](https://github.com/uriah65/Upgrader/blob/master/Documents/Fig03.png)
 
 **Regular Use**
 
-1. Each time user clicks on the shortcut the upgrader will compare local file dates with files in the deployment directory. If no new files are found, upgrader will start MyApp.exe.
+1. Each time user clicks on the shortcut the upgrader will keep comparing local files with the files in the deployment directory.
 2. As soon as newer files are discovered, upgrader will copy them over before start MyApp.exe. 
 ![](https://github.com/uriah65/Upgrader/blob/master/Documents/Fig04.png)
 
@@ -42,9 +42,9 @@ Here is how to set up an application (MyApp.exe) with the upgrader utility.
 
 ## Upgrader Configuration Settings
 
-Configuration settings is defined in **Upgrader.exe.config**. They include the following:
+Upgrader configuration is defined in **Upgrader.exe.config**. It includes:
 
-* **DeploymentDirectory** - The path to the deployment directory where the master copy of the application files is stored. For example: _\\networkshare\myapplication\base_.
+* **DeploymentDirectory** - The path to the deployment directory where the master copy of the application files is stored. For example: _\\\\networkshare\myapplication\base_.
 (required, string)
 
 * **StartuApplicationExe**  - The name of the main application executable that has to be started after Upgrader finishes. Can include arguments for the main executable. For example _MyApplication.exe arg1, arg2_.
